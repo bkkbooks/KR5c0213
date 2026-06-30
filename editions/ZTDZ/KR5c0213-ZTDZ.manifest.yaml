@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0213/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0213/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 北極真武佑聖真君禮文
+  date: '2015-08-29 00:54:30.981739'
+  source:
+    repository: kanripo
+    path: KR5c0213
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0213_000-ZTDZ.yaml, hash: 'sha256:218aed86dfc6687451d57a82a97df098ace1c0a3126e181dd07177c887a70f69'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0213_000-ZTDZ.markers.yaml, hash: 'sha256:e1f823b90f4e21dc854aa00855d4fc7e29550d4b626f3b178ffb198e99624a76'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0213_SJB_000-180379b
+    span:
+    - body
+    - 0
+    - 3364
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:737dacc33443a0355a2c6c709e0775cacdff6b583b59745e1c8104d1cc492eab
